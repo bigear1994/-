@@ -1,0 +1,7 @@
+{
+  "name": "幸福账本 (Happiness Ledger)",
+  "description": "一个温馨的家庭记账与幸福生活管理工具，支持收支追踪、智能财务分析、批量导入以及AI驱动的幸福生活建议。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
